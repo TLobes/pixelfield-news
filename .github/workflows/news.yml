@@ -1,0 +1,40 @@
+# PixelField daily news edition. Builds news-site/global/<date>.json once a day and commits it
+# to the `gh-pages` branch, served by GitHub Pages as the app's news server.
+# Set the repository secret ANTHROPIC_API_KEY to have Claude write the scenes; without it the
+# theme table in build_edition.py writes them.
+name: Daily news edition
+on:
+  schedule:
+    - cron: "0 11 * * *"      # 3 AM Pacific
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: news
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the news branch (or start it)
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch origin gh-pages && git worktree add site origin/gh-pages && git -C site switch -c gh-pages
+          else
+            git worktree add --detach site && git -C site switch --orphan gh-pages
+          fi
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install anthropic
+      - name: Build today's edition
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 build_edition.py --out site
+      - name: Publish
+        working-directory: site
+        run: |
+          git config user.name "pixelfield-news"
+          git config user.email "pixelfield-news@users.noreply.github.com"
+          touch .nojekyll
+          git add -A
+          git commit -m "Edition $(date -u +%F)" || exit 0
+          git push origin gh-pages
