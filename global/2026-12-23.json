@@ -1,0 +1,459 @@
+{
+ "schema": "pixelfield.news/1",
+ "date": "2026-12-23",
+ "scope": "global",
+ "stories": [
+  {
+   "id": "2026-12-23-the-man-with-no-name-who-became-a-giant-",
+   "headline": "The Man With No Name who became a giant of American cinema",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Movie night has stopped so someone can do their impression of the star.",
+    "cast": [
+     {
+      "name": "Duchess Darla",
+      "role": "the critic",
+      "look": {
+       "hair": 14,
+       "skin": 13,
+       "shirt": 5,
+       "pants": 1
+      },
+      "looks": [
+       "Duchess Darla, the critic, holding today's paper."
+      ],
+      "says": [
+       "Two thumbs. Possibly three.",
+       "They don't make them like that anymore."
+      ]
+     },
+     {
+      "name": "Chuck",
+      "role": "the impressionist",
+      "look": {
+       "hair": 6,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 8
+      },
+      "looks": [
+       "Chuck, the impressionist, holding today's paper."
+      ],
+      "says": [
+       "Here's my version. Picture a hat.",
+       "I could have been in pictures."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "PREMIERE"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-girl-12-finds-700-000-year-old-mammoth-t",
+   "headline": "Girl, 12, finds 700,000-year-old mammoth tooth",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A find from today's paper has the whole apartment playing explorer.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the expert",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the expert, holding today's paper."
+      ],
+      "says": [
+       "Careful. That's older than the building.",
+       "Notice the ridges. No, the other ridges."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the junior explorer",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the junior explorer, holding today's paper."
+      ],
+      "says": [
+       "I found a bone under the couch once.",
+       "Can I keep it?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "box",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-stalled-rule-at-secretive-export-control",
+   "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A gadget fan is explaining the new thing; the room is not convinced.",
+    "cast": [
+     {
+      "name": "Priya",
+      "role": "the early adopter",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 11,
+       "pants": 1
+      },
+      "looks": [
+       "Priya, the early adopter, holding today's paper."
+      ],
+      "says": [
+       "It's the future. It just needs an update.",
+       "Read the reviews. Okay, don't."
+      ]
+     },
+     {
+      "name": "Walt",
+      "role": "the holdout",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 8,
+       "pants": 6
+      },
+      "looks": [
+       "Walt, the holdout, holding today's paper."
+      ],
+      "says": [
+       "My phone makes calls. That's the feature.",
+       "Does it come in beige?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "model",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-an-uncontacted-tribe-has-emerged-from-th",
+   "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A find from today's paper has the whole apartment playing explorer.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the expert",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the expert, holding today's paper."
+      ],
+      "says": [
+       "Careful. That's older than the building.",
+       "Notice the ridges. No, the other ridges."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the junior explorer",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the junior explorer, holding today's paper."
+      ],
+      "says": [
+       "I found a bone under the couch once.",
+       "Can I keep it?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "box",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-spacex-completes-first-full-recovery-of-",
+   "headline": "SpaceX completes first full recovery of Starship rocket",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-hydropower-project-threatens-one-of-indi",
+   "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-trump-s-latest-plans-to-revamp-washingto",
+   "headline": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-famous-fans-celebrate-50-years-of-aardma",
+   "headline": "Famous fans celebrate 50 years of Aardman's animation magic",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Movie night has stopped so someone can do their impression of the star.",
+    "cast": [
+     {
+      "name": "Duchess Darla",
+      "role": "the critic",
+      "look": {
+       "hair": 14,
+       "skin": 13,
+       "shirt": 5,
+       "pants": 1
+      },
+      "looks": [
+       "Duchess Darla, the critic, holding today's paper."
+      ],
+      "says": [
+       "Two thumbs. Possibly three.",
+       "They don't make them like that anymore."
+      ]
+     },
+     {
+      "name": "Chuck",
+      "role": "the impressionist",
+      "look": {
+       "hair": 6,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 8
+      },
+      "looks": [
+       "Chuck, the impressionist, holding today's paper."
+      ],
+      "says": [
+       "Here's my version. Picture a hat.",
+       "I could have been in pictures."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "PREMIERE"
+     }
+    ]
+   }
+  }
+ ]
+}
