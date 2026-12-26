@@ -1,0 +1,458 @@
+{
+ "schema": "pixelfield.news/1",
+ "date": "2026-12-26",
+ "scope": "global",
+ "stories": [
+  {
+   "id": "2026-12-26-squeezable-and-stretchable-the-year-of-t",
+   "headline": "Squeezable and stretchable - the year of the squishy",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-christmas-eve-spacewalk-crew-encounters-",
+   "headline": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-unlicensed-betting-sponsors-to-be-banned",
+   "headline": "Unlicensed betting sponsors to be banned from Premier League",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two fans are replaying the big game with salt shakers on the coffee table.",
+    "cast": [
+     {
+      "name": "Jess",
+      "role": "the fan",
+      "look": {
+       "hair": 14,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 1
+      },
+      "looks": [
+       "Jess, the fan, holding today's paper."
+      ],
+      "says": [
+       "That was never offside.",
+       "I called it. I texted everyone."
+      ]
+     },
+     {
+      "name": "Barry",
+      "role": "the other fan",
+      "look": {
+       "hair": 8,
+       "skin": 6,
+       "shirt": 1,
+       "pants": 8
+      },
+      "looks": [
+       "Barry, the other fan, holding today's paper."
+      ],
+      "says": [
+       "Rewind it. Rewind it again.",
+       "We'll get them next season."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "trophy",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-stalled-rule-at-secretive-export-control",
+   "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A gadget fan is explaining the new thing; the room is not convinced.",
+    "cast": [
+     {
+      "name": "Priya",
+      "role": "the early adopter",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 11,
+       "pants": 1
+      },
+      "looks": [
+       "Priya, the early adopter, holding today's paper."
+      ],
+      "says": [
+       "It's the future. It just needs an update.",
+       "Read the reviews. Okay, don't."
+      ]
+     },
+     {
+      "name": "Walt",
+      "role": "the holdout",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 8,
+       "pants": 6
+      },
+      "looks": [
+       "Walt, the holdout, holding today's paper."
+      ],
+      "says": [
+       "My phone makes calls. That's the feature.",
+       "Does it come in beige?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "model",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-final-and-biggest-supermoon-of-2026-brig",
+   "headline": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-download-now",
+   "headline": "Download now",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-from-backstabbing-to-books-rachel-duffy-",
+   "headline": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two fans are replaying the big game with salt shakers on the coffee table.",
+    "cast": [
+     {
+      "name": "Jess",
+      "role": "the fan",
+      "look": {
+       "hair": 14,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 1
+      },
+      "looks": [
+       "Jess, the fan, holding today's paper."
+      ],
+      "says": [
+       "That was never offside.",
+       "I called it. I texted everyone."
+      ]
+     },
+     {
+      "name": "Barry",
+      "role": "the other fan",
+      "look": {
+       "hair": 8,
+       "skin": 6,
+       "shirt": 1,
+       "pants": 8
+      },
+      "looks": [
+       "Barry, the other fan, holding today's paper."
+      ],
+      "says": [
+       "Rewind it. Rewind it again.",
+       "We'll get them next season."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "trophy",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-why-tv-prices-are-beating-inflation",
+   "headline": "Why TV prices are beating inflation",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "The household budget meeting is going about as well as the markets.",
+    "cast": [
+     {
+      "name": "Rosa",
+      "role": "the accountant",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 15,
+       "pants": 1
+      },
+      "looks": [
+       "Rosa, the accountant, holding today's paper."
+      ],
+      "says": [
+       "The numbers say no.",
+       "We're fine. We're fine-ish."
+      ]
+     },
+     {
+      "name": "Hank",
+      "role": "the optimist",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 2,
+       "pants": 8
+      },
+      "looks": [
+       "Hank, the optimist, holding today's paper."
+      ],
+      "says": [
+       "Up is the direction I like.",
+       "Buy low. How low is low?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
