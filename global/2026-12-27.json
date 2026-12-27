@@ -1,0 +1,460 @@
+{
+ "schema": "pixelfield.news/1",
+ "date": "2026-12-27",
+ "scope": "global",
+ "stories": [
+  {
+   "id": "2026-12-27-beavers-and-their-baby-create-new-wetlan",
+   "headline": "Beavers and their baby create new wetland habitat",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-wales-longest-drought-in-20-years-comes-",
+   "headline": "Wales' longest drought in 20 years comes to an end",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-england-faces-more-water-restrictions-th",
+   "headline": "England faces more water restrictions this summer unless heavy rain falls",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors are arguing about the weather report as if it were a sports score.",
+    "cast": [
+     {
+      "name": "Stormy Dale",
+      "role": "the forecaster",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Stormy Dale, the forecaster, holding today's paper."
+      ],
+      "says": [
+       "Mark my words. Layers.",
+       "The chart doesn't lie. The chart is just dramatic."
+      ]
+     },
+     {
+      "name": "Gus",
+      "role": "the skeptic",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 2,
+       "pants": 8
+      },
+      "looks": [
+       "Gus, the skeptic, holding today's paper."
+      ],
+      "says": [
+       "I'll believe it when it's on my porch.",
+       "My knee says otherwise."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-dementia-symptoms-can-cause-a-psychiatri",
+   "headline": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-images-of-asteroid-targeted-to-test-eart",
+   "headline": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-quiz-of-the-year-2026-part-2-who-was-thi",
+   "headline": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Movie night has stopped so someone can do their impression of the star.",
+    "cast": [
+     {
+      "name": "Duchess Darla",
+      "role": "the critic",
+      "look": {
+       "hair": 14,
+       "skin": 13,
+       "shirt": 5,
+       "pants": 1
+      },
+      "looks": [
+       "Duchess Darla, the critic, holding today's paper."
+      ],
+      "says": [
+       "Two thumbs. Possibly three.",
+       "They don't make them like that anymore."
+      ]
+     },
+     {
+      "name": "Chuck",
+      "role": "the impressionist",
+      "look": {
+       "hair": 6,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 8
+      },
+      "looks": [
+       "Chuck, the impressionist, holding today's paper."
+      ],
+      "says": [
+       "Here's my version. Picture a hat.",
+       "I could have been in pictures."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "PREMIERE"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-us-storm-continues-to-disrupt-holiday-tr",
+   "headline": "US storm continues to disrupt holiday travel",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors are arguing about the weather report as if it were a sports score.",
+    "cast": [
+     {
+      "name": "Stormy Dale",
+      "role": "the forecaster",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Stormy Dale, the forecaster, holding today's paper."
+      ],
+      "says": [
+       "Mark my words. Layers.",
+       "The chart doesn't lie. The chart is just dramatic."
+      ]
+     },
+     {
+      "name": "Gus",
+      "role": "the skeptic",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 2,
+       "pants": 8
+      },
+      "looks": [
+       "Gus, the skeptic, holding today's paper."
+      ],
+      "says": [
+       "I'll believe it when it's on my porch.",
+       "My knee says otherwise."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-27-download-now",
+   "headline": "Download now",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  }
+ ]
+}
