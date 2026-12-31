@@ -1,0 +1,458 @@
+{
+ "schema": "pixelfield.news/1",
+ "date": "2026-12-31",
+ "scope": "global",
+ "stories": [
+  {
+   "id": "2026-12-31-paul-mescal-and-denzel-washington-star-i",
+   "headline": "Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-fireball-meteor-shower-to-end-the-year-a",
+   "headline": "'Fireball' meteor shower to end the year and start 2027",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-wallace-gromit-s-nick-park-strictly-s-sh",
+   "headline": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Someone has pointed a telescope out the window and is narrating the sky to anyone nearby.",
+    "cast": [
+     {
+      "name": "Dr. Fennimore",
+      "role": "the stargazer",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 15,
+       "pants": 8
+      },
+      "looks": [
+       "Dr. Fennimore, the stargazer, holding today's paper."
+      ],
+      "says": [
+       "Look, there. No, the other there.",
+       "Space is mostly waiting, then everything at once."
+      ]
+     },
+     {
+      "name": "Teddy",
+      "role": "the neighbor kid",
+      "look": {
+       "hair": 6,
+       "skin": 6,
+       "shirt": 2,
+       "pants": 1
+      },
+      "looks": [
+       "Teddy, the neighbor kid, holding today's paper."
+      ],
+      "says": [
+       "Is that a planet or a plane?",
+       "Can we see aliens yet?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-2026-was-the-year-that-ai-became-impossi",
+   "headline": "2026 was the year that AI became impossible to ignore",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A gadget fan is explaining the new thing; the room is not convinced.",
+    "cast": [
+     {
+      "name": "Priya",
+      "role": "the early adopter",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 11,
+       "pants": 1
+      },
+      "looks": [
+       "Priya, the early adopter, holding today's paper."
+      ],
+      "says": [
+       "It's the future. It just needs an update.",
+       "Read the reviews. Okay, don't."
+      ]
+     },
+     {
+      "name": "Walt",
+      "role": "the holdout",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 8,
+       "pants": 6
+      },
+      "looks": [
+       "Walt, the holdout, holding today's paper."
+      ],
+      "says": [
+       "My phone makes calls. That's the feature.",
+       "Does it come in beige?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "model",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-uk-woman-trafficked-to-epstein-ranch-new",
+   "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-in-2026-filmmaking-turned-to-the-artific",
+   "headline": "In 2026, filmmaking turned to the artifice of storytelling",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Movie night has stopped so someone can do their impression of the star.",
+    "cast": [
+     {
+      "name": "Duchess Darla",
+      "role": "the critic",
+      "look": {
+       "hair": 14,
+       "skin": 13,
+       "shirt": 5,
+       "pants": 1
+      },
+      "looks": [
+       "Duchess Darla, the critic, holding today's paper."
+      ],
+      "says": [
+       "Two thumbs. Possibly three.",
+       "They don't make them like that anymore."
+      ]
+     },
+     {
+      "name": "Chuck",
+      "role": "the impressionist",
+      "look": {
+       "hair": 6,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 8
+      },
+      "looks": [
+       "Chuck, the impressionist, holding today's paper."
+      ],
+      "says": [
+       "Here's my version. Picture a hat.",
+       "I could have been in pictures."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "PREMIERE"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-why-has-the-us-banned-chinese-cars",
+   "headline": "Why has the US banned Chinese cars?",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-storm-eric-to-bring-snow-and-strong-wind",
+   "headline": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors are arguing about the weather report as if it were a sports score.",
+    "cast": [
+     {
+      "name": "Stormy Dale",
+      "role": "the forecaster",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Stormy Dale, the forecaster, holding today's paper."
+      ],
+      "says": [
+       "Mark my words. Layers.",
+       "The chart doesn't lie. The chart is just dramatic."
+      ]
+     },
+     {
+      "name": "Gus",
+      "role": "the skeptic",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 2,
+       "pants": 8
+      },
+      "looks": [
+       "Gus, the skeptic, holding today's paper."
+      ],
+      "says": [
+       "I'll believe it when it's on my porch.",
+       "My knee says otherwise."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
