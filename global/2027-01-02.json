@@ -1,0 +1,460 @@
+{
+ "schema": "pixelfield.news/1",
+ "date": "2027-01-02",
+ "scope": "global",
+ "stories": [
+  {
+   "id": "2027-01-02-how-cleaning-up-the-air-is-speeding-up-g",
+   "headline": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A gadget fan is explaining the new thing; the room is not convinced.",
+    "cast": [
+     {
+      "name": "Priya",
+      "role": "the early adopter",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 11,
+       "pants": 1
+      },
+      "looks": [
+       "Priya, the early adopter, holding today's paper."
+      ],
+      "says": [
+       "It's the future. It just needs an update.",
+       "Read the reviews. Okay, don't."
+      ]
+     },
+     {
+      "name": "Walt",
+      "role": "the holdout",
+      "look": {
+       "hair": 7,
+       "skin": 12,
+       "shirt": 8,
+       "pants": 6
+      },
+      "looks": [
+       "Walt, the holdout, holding today's paper."
+      ],
+      "says": [
+       "My phone makes calls. That's the feature.",
+       "Does it come in beige?"
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "model",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-the-president-is-now-in-charge-of-pickin",
+   "headline": "The president is now in charge of picking the head of the Copyright Office",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "A kitchen-table debate is getting a little too official.",
+    "cast": [
+     {
+      "name": "Councilor Pugh",
+      "role": "for",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 0
+      },
+      "looks": [
+       "Councilor Pugh, for, holding today's paper."
+      ],
+      "says": [
+       "Point of order.",
+       "I'd like that in the minutes."
+      ]
+     },
+     {
+      "name": "Councilor Ames",
+      "role": "against",
+      "look": {
+       "hair": 6,
+       "skin": 13,
+       "shirt": 14,
+       "pants": 1
+      },
+      "looks": [
+       "Councilor Ames, against, holding today's paper."
+      ],
+      "says": [
+       "I yield my time to the snacks.",
+       "Let's table this. Literally."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-raducanu-helps-gb-win-on-her-return-from",
+   "headline": "Raducanu helps GB win on her return from injury",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two fans are replaying the big game with salt shakers on the coffee table.",
+    "cast": [
+     {
+      "name": "Jess",
+      "role": "the fan",
+      "look": {
+       "hair": 14,
+       "skin": 12,
+       "shirt": 4,
+       "pants": 1
+      },
+      "looks": [
+       "Jess, the fan, holding today's paper."
+      ],
+      "says": [
+       "That was never offside.",
+       "I called it. I texted everyone."
+      ]
+     },
+     {
+      "name": "Barry",
+      "role": "the other fan",
+      "look": {
+       "hair": 8,
+       "skin": 6,
+       "shirt": 1,
+       "pants": 8
+      },
+      "looks": [
+       "Barry, the other fan, holding today's paper."
+      ],
+      "says": [
+       "Rewind it. Rewind it again.",
+       "We'll get them next season."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "trophy",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-new-year-but-same-defensive-issues-for-m",
+   "headline": "New year but same defensive issues for Man Utd",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-cushendun-teenager-joins-project-to-save",
+   "headline": "Cushendun teenager joins project to save hometown coastline",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-kashmir-villagers-tell-bbc-they-dug-for-",
+   "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-rescued-donkey-recovers-and-gives-birth-",
+   "headline": "Rescued donkey recovers and gives birth to foal",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckddd7j3dl92o?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors read the morning paper aloud to each other, with commentary.",
+    "cast": [
+     {
+      "name": "Mo",
+      "role": "the reader",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Mo, the reader, holding today's paper."
+      ],
+      "says": [
+       "Listen to this one.",
+       "Can you believe it?"
+      ]
+     },
+     {
+      "name": "Dot",
+      "role": "the listener",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 13,
+       "pants": 1
+      },
+      "looks": [
+       "Dot, the listener, holding today's paper."
+      ],
+      "says": [
+       "Read it again, slower.",
+       "That's what they want you to think."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "sign",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ],
+      "text": "NEWS"
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-why-this-super-el-ni-o-is-raising-new-qu",
+   "headline": "Why this super El Niño is raising new questions about our changing climate",
+   "source": {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+   },
+   "summary": "Today's headline, as the neighbors see it.",
+   "tieIn": {
+    "caption": "Two neighbors are arguing about the weather report as if it were a sports score.",
+    "cast": [
+     {
+      "name": "Stormy Dale",
+      "role": "the forecaster",
+      "look": {
+       "hair": 0,
+       "skin": 6,
+       "shirt": 9,
+       "pants": 1
+      },
+      "looks": [
+       "Stormy Dale, the forecaster, holding today's paper."
+      ],
+      "says": [
+       "Mark my words. Layers.",
+       "The chart doesn't lie. The chart is just dramatic."
+      ]
+     },
+     {
+      "name": "Gus",
+      "role": "the skeptic",
+      "look": {
+       "hair": 8,
+       "skin": 12,
+       "shirt": 2,
+       "pants": 8
+      },
+      "looks": [
+       "Gus, the skeptic, holding today's paper."
+      ],
+      "says": [
+       "I'll believe it when it's on my porch.",
+       "My knee says otherwise."
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "chart",
+      "looks": [
+       "A prop from today's story, brought home for the argument."
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
